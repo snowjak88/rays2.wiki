@@ -18,4 +18,4 @@ Illustrates objects having separate reflectivity fractions via composite ColorSc
 ## 2016-09-02-2
 Same as above, but with antialiasing.
 
-![sample image - 2016-09-02-2](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image%20-%202016-09-02-2.png)
+![sample image - 2016-09-02-2](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image-2016-09-02-2.png)
