@@ -14,4 +14,4 @@ A field of checkered spheres.
 
 Illustrates objects having separate reflectivity fractions via composite ColorSchemes.
 
-![sample image - 2016-09-01](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image%20-%202016-09-02.png)
+![sample image - 2016-09-02](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image%20-%202016-09-02.png)
