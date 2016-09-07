@@ -9,7 +9,7 @@ This image illustrates the effect of several CSG (constructive solid geometry) o
       )
     )
 
-![sample image - 2016-09-07](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image-2016-09-07.png)
+![sample image - 2016-09-07](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image%20-%202016-09-07.png)
 
 
 ## 2016-09-02-2
