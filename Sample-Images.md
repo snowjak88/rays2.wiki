@@ -15,7 +15,7 @@ This illustrates support for Fresnel reflection and refraction, and an oversimpl
 ## 2016-09-09
 This illustrates spherical environment mapping (using [this environment map image](https://github.com/snowjak88/ray2/blob/master/rays2/src/resources/images/spherical-map-field2.jpg)).
 
-![sample image - 2016-09-09](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image-2016-09-09.png)
+![sample image - 2016-09-09](https://github.com/snowjak88/ray2/blob/add-photon-mapping/rays2/doc/sample-images/image%20-%202016-09-09.png)
 
 
 
