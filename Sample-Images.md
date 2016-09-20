@@ -37,7 +37,7 @@ There are several visual artifacts still visible here -- e.g, spurious shadows -
 ## 2016-09-02-2
 Same as previous, but with antialiasing.
 
-![sample image - 2016-09-02-2](https://github.com/snowjak88/ray2/blob/master/rays2/doc/sample-images/image-2016-09-02-2.png)
+![sample image - 2016-09-02-2](https://github.com/snowjak88/ray2/blob/add-photon-mapping/rays2/doc/sample-images/image%20-%202016-09-02.png)
 
 
 ## 2016-09-02
